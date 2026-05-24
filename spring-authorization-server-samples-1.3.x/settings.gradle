@@ -1,0 +1,15 @@
+rootProject.name = "spring-authorization-server-samples-1.3.x"
+
+include "samples:default-authorizationserver"
+include "samples:demo-authorizationserver"
+include "samples:demo-client"
+include "samples:messages-resource"
+include "samples:users-resource"
+include "samples:x509-certificate-generator"
+
+project(":samples:default-authorizationserver").buildFileName = "samples-default-authorizationserver.gradle"
+project(":samples:demo-authorizationserver").buildFileName = "samples-demo-authorizationserver.gradle"
+project(":samples:demo-client").buildFileName = "samples-demo-client.gradle"
+project(":samples:messages-resource").buildFileName = "samples-messages-resource.gradle"
+project(":samples:users-resource").buildFileName = "samples-users-resource.gradle"
+project(":samples:x509-certificate-generator").buildFileName = "samples-x509-certificate-generator.gradle"

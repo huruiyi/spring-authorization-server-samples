@@ -1,0 +1,11 @@
+rootProject.name = "spring-authorization-server-samples-1.1.x"
+
+include "samples:default-authorizationserver"
+include "samples:demo-authorizationserver"
+include "samples:demo-client"
+include "samples:messages-resource"
+
+project(":samples:default-authorizationserver").buildFileName = "samples-default-authorizationserver.gradle"
+project(":samples:demo-authorizationserver").buildFileName = "samples-demo-authorizationserver.gradle"
+project(":samples:demo-client").buildFileName = "samples-demo-client.gradle"
+project(":samples:messages-resource").buildFileName = "samples-messages-resource.gradle"

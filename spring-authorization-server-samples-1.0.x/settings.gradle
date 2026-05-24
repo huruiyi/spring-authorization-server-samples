@@ -1,0 +1,13 @@
+﻿rootProject.name = "spring-authorization-server-samples-1.0.x"
+
+include "samples:custom-consent-authorizationserver"
+include "samples:default-authorizationserver"
+include "samples:federated-identity-authorizationserver"
+include "samples:messages-client"
+include "samples:messages-resource"
+
+project(":samples:custom-consent-authorizationserver").buildFileName = "samples-custom-consent-authorizationserver.gradle"
+project(":samples:default-authorizationserver").buildFileName = "samples-default-authorizationserver.gradle"
+project(":samples:federated-identity-authorizationserver").buildFileName = "samples-federated-identity-authorizationserver.gradle"
+project(":samples:messages-client").buildFileName = "samples-messages-client.gradle"
+project(":samples:messages-resource").buildFileName = "samples-messages-resource.gradle"
