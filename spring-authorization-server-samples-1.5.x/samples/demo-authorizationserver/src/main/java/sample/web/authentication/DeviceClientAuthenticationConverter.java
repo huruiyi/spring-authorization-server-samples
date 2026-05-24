@@ -29,8 +29,8 @@ import org.springframework.security.oauth2.core.OAuth2ErrorCodes;
 import org.springframework.security.oauth2.core.endpoint.OAuth2ParameterNames;
 import org.springframework.security.web.authentication.AuthenticationConverter;
 import org.springframework.security.web.util.matcher.AndRequestMatcher;
-import org.springframework.security.web.util.matcher.AntPathRequestMatcher;
 import org.springframework.security.web.util.matcher.RequestMatcher;
+import org.springframework.util.AntPathMatcher;
 import org.springframework.util.StringUtils;
 
 /**
@@ -45,10 +45,12 @@ public final class DeviceClientAuthenticationConverter implements Authentication
 	public DeviceClientAuthenticationConverter(String deviceAuthorizationEndpointUri) {
 		RequestMatcher clientIdParameterMatcher = request ->
 				request.getParameter(OAuth2ParameterNames.CLIENT_ID) != null;
+		AntPathMatcher pathMatcher = new AntPathMatcher();
+		RequestMatcher uriMatcher = request ->
+				pathMatcher.match(deviceAuthorizationEndpointUri, request.getRequestURI()) &&
+						HttpMethod.POST.name().equalsIgnoreCase(request.getMethod());
 		this.deviceAuthorizationRequestMatcher = new AndRequestMatcher(
-				new AntPathRequestMatcher(
-						deviceAuthorizationEndpointUri, HttpMethod.POST.name()),
-				clientIdParameterMatcher);
+				uriMatcher, clientIdParameterMatcher);
 		this.deviceAccessTokenRequestMatcher = request ->
 				AuthorizationGrantType.DEVICE_CODE.getValue().equals(request.getParameter(OAuth2ParameterNames.GRANT_TYPE)) &&
 						request.getParameter(OAuth2ParameterNames.DEVICE_CODE) != null &&
