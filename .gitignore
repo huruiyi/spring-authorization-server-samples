@@ -31,3 +31,7 @@ Thumbs.db
 # Node (SPA client)
 node_modules/
 dist/
+.claude
+/.claude
+/.codeartsdoer
+/.arts
