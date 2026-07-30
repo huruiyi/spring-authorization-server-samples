@@ -8,13 +8,13 @@
 
 | 目录 | 授权服务器版本 | JDK |
 |---|---|---|
-| [spring-authorization-server-samples-0.4.x](spring-authorization-server-samples-0.4.x/) | 0.4.x | 1.8 |
-| [spring-authorization-server-samples-1.0.x](spring-authorization-server-samples-1.0.x/) | 1.0.x | 17 |
-| [spring-authorization-server-samples-1.1.x](spring-authorization-server-samples-1.1.x/) | 1.1.x | 17 |
-| [spring-authorization-server-samples-1.2.x](spring-authorization-server-samples-1.2.x/) | 1.2.x | 17 |
-| [spring-authorization-server-samples-1.3.x](spring-authorization-server-samples-1.3.x/) | 1.3.x | 17 |
-| [spring-authorization-server-samples-1.4.x](spring-authorization-server-samples-1.4.x/) | 1.4.x | 17 |
-| [spring-authorization-server-samples-1.5.x](spring-authorization-server-samples-1.5.x/) | 1.5.x | 17 |
+| [samples-0_4_x](samples-0_4_x/) | 0.4.x | 1.8 |
+| [samples-1_0_x](samples-1_0_x/) | 1.0.x | 17 |
+| [samples-1_1_x](samples-1_1_x/) | 1.1.x | 17 |
+| [samples-1_2_x](samples-1_2_x/) | 1.2.x | 17 |
+| [samples-1_3_x](samples-1_3_x/) | 1.3.x | 17 |
+| [samples-1_4_x](samples-1_4_x/) | 1.4.x | 17 |
+| [samples-1_5_x](samples-1_5_x/) | 1.5.x | 17 |
 
 > 每个版本目录都是独立的 Gradle 多项目构建，根 `build.gradle` 通过 `subprojects` 块统一设置 JDK 版本。
 
@@ -82,13 +82,13 @@ OAuth2 客户端示例，演示多种授权流程。
 
 ```
 v-samples/
-├── spring-authorization-server-samples-0.4.x/
-├── spring-authorization-server-samples-1.0.x/
-├── spring-authorization-server-samples-1.1.x/
-├── spring-authorization-server-samples-1.2.x/
-├── spring-authorization-server-samples-1.3.x/
-├── spring-authorization-server-samples-1.4.x/
-└── spring-authorization-server-samples-1.5.x/
+├── samples-0_4_x/
+├── samples-1_0_x/
+├── samples-1_1_x/
+├── samples-1_2_x/
+├── samples-1_3_x/
+├── samples-1_4_x/
+└── samples-1_5_x/
     ├── build.gradle              # 根构建文件，统一设置 subprojects JDK/版本
     ├── settings.gradle           # 多项目包含定义
     └── samples/

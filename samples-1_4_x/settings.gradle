@@ -1,5 +1,6 @@
-rootProject.name = "spring-authorization-server-samples-1.3.x"
+rootProject.name = "samples-1_4_x"
 
+include "samples:backend-for-spa-client"
 include "samples:default-authorizationserver"
 include "samples:demo-authorizationserver"
 include "samples:demo-client"
@@ -7,6 +8,7 @@ include "samples:messages-resource"
 include "samples:users-resource"
 include "samples:x509-certificate-generator"
 
+project(":samples:backend-for-spa-client").buildFileName = "backend-for-spa-client.gradle"
 project(":samples:default-authorizationserver").buildFileName = "default-authorizationserver.gradle"
 project(":samples:demo-authorizationserver").buildFileName = "demo-authorizationserver.gradle"
 project(":samples:demo-client").buildFileName = "demo-client.gradle"

@@ -1,4 +1,4 @@
-rootProject.name = "spring-authorization-server-samples-1.2.x"
+rootProject.name = "samples-1_1_x"
 
 include "samples:default-authorizationserver"
 include "samples:demo-authorizationserver"
